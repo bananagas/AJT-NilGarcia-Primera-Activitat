@@ -1,0 +1,15 @@
+Exercici 1: les fórmules estan bé, però hauries d'haver re-executat les cel·les en ordre
+  Fixa't que per les 5 entrades a 8,35€, m'has posat que valdran 79,98€. (Erroni). El mateix per les 354 entrades.
+  1,75/2p
+Exercici 2: bé. 1.5/1.5p
+Exercici 3: bé 1.5/1.5p
+Exerici 4: 
+  cal definir la primera i última lletra amb nom[0] i nom[-1]
+  fas dues línies upper = nom.upper() i lower = nom.lower() que són innecessàries
+  3/4p
+
+Jupyter notebook: 1/1
+Github: 1/1
+
+  Nota: 1+1+3+3+1,75 = 2 + 6+ 1,75 = 9,75/11 = 8,88
+  
